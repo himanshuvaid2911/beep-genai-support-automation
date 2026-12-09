@@ -1,0 +1,11 @@
+message_id,message,intent,needs_review
+M084,Please help. certificate download link not working,certificate_not_received,False
+M042,"Hi, videos are not loading !!",course_access,False
+M168,internship dilwaoge kya course ke baad !!,job_guarantee_question,False
+M014,OTP nahi aa raha login ke liye !!,login_issue,False
+M017,"Transaction failed twice, amount gone. help !!",payment_failed,False
+M135,"Hi, Data Analytics course itna mehenga kyun hai? ?",price_question,False
+M060,"Pls reply refund chahiye please, galti se buy ho gaya pls",refund_request,False
+M110,Bhai please stop sending messages ?,stop_messages,False
+M010,sir paisa kat gaya but course nahi khula asap,payment_failed,False
+M097,"Please help. bought by mistake yesterday, need refund ?",refund_request,False

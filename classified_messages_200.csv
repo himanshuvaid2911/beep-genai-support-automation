@@ -1,0 +1,1001 @@
+message_id,message,intent,needs_review,rationale,raw_output,error
+M001,Pls reply price kya hai spoken english ka,price_question,False,Customer asks about the price of a course in spoken English,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of a course in spoken English""
+}",
+M002,Please help. do you give placement guarantee asap,job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M003,Urgent!! student discount milega?,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M004,Please help. mat bhejo message baar baar,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M005,"Urgent!! Test pass kiya, certificate kab milega? thanks",certificate_not_received,False,Customer asks about receiving the certificate after passing the test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about receiving the certificate after passing the test""
+}",
+M006,"hello sir, otp nahi aa raha login ke liye asap",login_issue,False,customer mentions OTP not arriving for login,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""customer mentions OTP not arriving for login""
+}",
+M007,sir mat bhejo message baar baar asap,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M008,sir student discount milega?,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M009,Bhai please stop sending messages thanks,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M010,sir paisa kat gaya but course nahi khula asap,payment_failed,False,Payment was made but course access is missing,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment was made but course access is missing""
+}",
+M011,"Hi, OTP nahi aa raha login ke liye !!",login_issue,False,OTP not received for login attempt,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""OTP not received for login attempt""
+}",
+M012,Bhai refund process kya hai? 3 din pehle liya tha ?,refund_request,False,Customer asks about the refund process and mentions it was 3 days ago.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the refund process and mentions it was 3 days ago.""
+}",
+M013,my certificate pdf never came after the final test pls,certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M014,OTP nahi aa raha login ke liye !!,login_issue,False,OTP not received for login attempt,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""OTP not received for login attempt""
+}",
+M015,Please help. unsubscribe me pls,stop_messages,False,Customer requests to unsubscribe or stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to unsubscribe or stop messages""
+}",
+M016,Pls reply Please cancel my order and return my money !!,refund_request,False,Customer explicitly asks to cancel order and return money,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks to cancel order and return money""
+}",
+M017,"Transaction failed twice, amount gone. help !!",payment_failed,False,Transaction failed twice and amount gone,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Transaction failed twice and amount gone""
+}",
+M018,payment failed but money debited from my account,payment_failed,False,Payment explicitly failed and money was deducted from the account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed and money was deducted from the account""
+}",
+M019,"Hello sir, app me login karte hi logout ho jata hai thanks",login_issue,False,Customer mentions login issues with app logging out automatically,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login issues with app logging out automatically""
+}",
+M020,Urgent!! is there any discount code,price_question,False,Customer asks about a discount code,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about a discount code""
+}",
+M021,sir Data Analytics course itna mehenga kyun hai? asap,price_question,False,Customer asking about the price of a course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asking about the price of a course""
+}",
+M022,after certificate will companies call me ?,job_guarantee_question,False,Customer asks about company calls related to job guarantees,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about company calls related to job guarantees""
+}",
+M023,"Hi, refund chahiye please, galti se buy ho gaya ?",refund_request,False,Customer explicitly asks for a refund due to a mistake in purchase.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund due to a mistake in purchase.""
+}",
+M024,"Hi, EMI option hai kya 1499 wale course pe asap",price_question,False,Customer asks about EMI option for a course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about EMI option for a course""
+}",
+M025,"Hi, is there any discount code pls",price_question,False,Customer asks about discount codes,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about discount codes""
+}",
+M026,my certificate pdf never came after the final test pls,certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M027,student discount milega? !!,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M028,"hello sir, stop",stop_messages,False,Customer requested to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requested to stop messages""
+}",
+M029,sir please stop sending messages !!,stop_messages,False,Customer requests to stop receiving messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop receiving messages""
+}",
+M030,"transaction failed twice, amount gone. help asap",payment_failed,False,Customer mentions transaction failed twice and amount gone,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions transaction failed twice and amount gone""
+}",
+M031,sir where do i find my purchased course pls,course_access,False,Customer is looking for a purchased course,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer is looking for a purchased course""
+}",
+M032,Please help. OTP nahi aa raha login ke liye,login_issue,False,Customer mentions OTP not arriving for login,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions OTP not arriving for login""
+}",
+M033,Bhai internship dilwaoge kya course ke baad,job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M034,"hi, price kya hai spoken english ka thanks",price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M035,"Hi, is there any discount code asap",price_question,False,Customer asks about a discount code,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about a discount code""
+}",
+M036,Bhai price kya hai spoken english ka,price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M037,OTP nahi aa raha login ke liye thanks,login_issue,False,Customer mentioned OTP not received for login,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentioned OTP not received for login""
+}",
+M038,"hi, where is my certificate? finished all modules ?",certificate_not_received,False,Customer asks about certificate delivery and completion of modules,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about certificate delivery and completion of modules""
+}",
+M039,"sir cannot login, says user not found",login_issue,False,"Customer mentions user not found, indicating login issue","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions user not found, indicating login issue""
+}",
+M040,Pls reply Please cancel my order and return my money pls,refund_request,False,Customer requests cancellation of order and refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests cancellation of order and refund""
+}",
+M041,"Urgent!! forgot password, no reset email ?",login_issue,False,Forgot password issue with no reset email received,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Forgot password issue with no reset email received""
+}",
+M042,"Hi, videos are not loading !!",course_access,False,Videos not loading indicates course access issue,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Videos not loading indicates course access issue""
+}",
+M043,"hi, stop pls",stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M044,Urgent!! STOP ?,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M045,"sir cannot login, says user not found !!",login_issue,False,"Cannot log in, user not found","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Cannot log in, user not found""
+}",
+M046,"Hi, 100% job guarantee hai na?",job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M047,"Hi, student discount milega? pls",price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M048,refund process kya hai? 3 din pehle liya tha,refund_request,False,Customer asks about the refund process and mentions it was 3 days ago.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the refund process and mentions it was 3 days ago.""
+}",
+M049,Urgent!! certificate download link not working,certificate_not_received,False,Customer mentions certificate download link not working,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate download link not working""
+}",
+M050,Please help. after certificate will companies call me,job_guarantee_question,False,Customer asks about job calls after receiving certificate,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job calls after receiving certificate""
+}",
+M051,Please help. please stop sending messages,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M052,"Please help. Login loop on my phone, please fix",login_issue,False,Login loop issue mentioned by the customer,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Login loop issue mentioned by the customer""
+}",
+M053,Pls reply payment failed but money debited from my account thanks,payment_failed,False,Customer explicitly mentioned payment failed despite money being debited from their account.,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly mentioned payment failed despite money being debited from their account.""
+}",
+M054,"Hello sir, Please cancel my order and return my money",refund_request,False,Customer requests cancellation of order and refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests cancellation of order and refund""
+}",
+M055,"Hi, payment failed but money debited from my account asap",payment_failed,False,Payment explicitly failed and money was deducted from account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed and money was deducted from account""
+}",
+M056,bhai do you give placement guarantee thanks,job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M057,"Hi, Where is my certificate? finished all modules !!",certificate_not_received,False,Customer mentions not receiving certificate after completing all modules,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions not receiving certificate after completing all modules""
+}",
+M058,remove my number pls,stop_messages,False,Customer requests to remove messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove messages""
+}",
+M059,"refund chahiye please, galti se buy ho gaya asap",refund_request,False,Customer requests refund due to a purchase error.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests refund due to a purchase error.""
+}",
+M060,"Pls reply refund chahiye please, galti se buy ho gaya pls",refund_request,False,Customer requests refund due to incorrect purchase,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests refund due to incorrect purchase""
+}",
+M061,"Hello sir, module 3 locked even after payment? thanks",course_access,False,Module 3 locked despite payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Module 3 locked despite payment""
+}",
+M062,bhai emi option hai kya 1499 wale course pe pls,price_question,False,Customer asks about a specific course price,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about a specific course price""
+}",
+M063,Please help. certificate download link not working,certificate_not_received,False,certificate download link not working,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""certificate download link not working""
+}",
+M064,"Hello sir, remove my number !!",stop_messages,False,Customer requests to remove their number,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove their number""
+}",
+M065,price kya hai spoken english ka,price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M066,Pls reply do you give placement guarantee thanks,job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M067,Bhai internship dilwaoge kya course ke baad !!,job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M068,"urgent!! refund chahiye please, galti se buy ho gaya !!",refund_request,False,Customer requests refund due to incorrect purchase,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests refund due to incorrect purchase""
+}",
+M069,"Hello sir, student discount milega? pls",price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M070,"hello sir, remove my number",stop_messages,False,Customer requests to remove their number,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove their number""
+}",
+M071,"Transaction failed twice, amount gone. help",payment_failed,False,Transaction failed twice and amount gone,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Transaction failed twice and amount gone""
+}",
+M072,Please help. student discount milega? pls,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M073,"sir Login loop on my phone, please fix",login_issue,False,Customer mentions login loop on phone,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login loop on phone""
+}",
+M074,"Hello sir, STOP asap",stop_messages,False,Customer requested to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requested to stop messages""
+}",
+M075,Urgent!! is there any discount code !!,price_question,False,Customer asks about discount codes,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about discount codes""
+}",
+M076,"Pls reply Test pass kiya, certificate kab milega?",certificate_not_received,False,Customer asks about receiving the certificate after passing the test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about receiving the certificate after passing the test""
+}",
+M077,"Hello sir, is there any discount code",price_question,False,Customer asks about discount codes,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about discount codes""
+}",
+M078,"Hello sir, OTP nahi aa raha login ke liye asap",login_issue,False,Customer mentions OTP not arriving for login,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions OTP not arriving for login""
+}",
+M079,Please help. mat bhejo message baar baar,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M080,"Please help. UPI se pay kiya, amount deducted, access nahi mila asap",payment_failed,False,Payment made but access to course is not available,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment made but access to course is not available""
+}",
+M081,bhai stop pls,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M082,"Hi, course ke baad job milegi kya? asap",job_guarantee_question,False,Customer asks about job guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantees after completing a course.""
+}",
+M083,remove my number !!,stop_messages,False,Customer requests to remove messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove messages""
+}",
+M084,Please help. certificate download link not working,certificate_not_received,False,certificate download link not working,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""certificate download link not working""
+}",
+M085,Bhai I paid 249 but it shows payment pending !!,payment_failed,False,"Payment explicitly failed, is pending, or a transaction was unsuccessful","{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed, is pending, or a transaction was unsuccessful""
+}",
+M086,Urgent!! my certificate pdf never came after the final test ?,certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M087,"Hello sir, Data Analytics course itna mehenga kyun hai? pls",price_question,False,Customer asks about the price of the Data Analytics course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of the Data Analytics course""
+}",
+M088,Bhai price kya hai spoken english ka pls,price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M089,Pls reply module 3 locked even after payment? asap,course_access,False,Customer mentions module 3 locked despite payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions module 3 locked despite payment""
+}",
+M090,"Bhai Login loop on my phone, please fix thanks",login_issue,False,Customer mentions login issues on their phone,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login issues on their phone""
+}",
+M091,"Hi, module 3 locked even after payment? pls",course_access,False,Module 3 locked despite successful payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Module 3 locked despite successful payment""
+}",
+M092,Urgent!! 100% job guarantee hai na? thanks,job_guarantee_question,False,Customer asks about job guarantee,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantee""
+}",
+M093,Urgent!! Where is my certificate? finished all modules ?,certificate_not_received,False,Customer asks about a missing certificate after completing all modules,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about a missing certificate after completing all modules""
+}",
+M094,Bhai mat bhejo message baar baar !!,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M095,sir course khul nahi raha app me pls,course_access,False,Customer mentions course not opening in the app,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions course not opening in the app""
+}",
+M096,Bhai unsubscribe me,stop_messages,False,Customer requested to unsubscribe or stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requested to unsubscribe or stop messages""
+}",
+M097,"Please help. bought by mistake yesterday, need refund ?",refund_request,False,Customer asks for a refund for a purchased course,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks for a refund for a purchased course""
+}",
+M098,"Hello sir, bought by mistake yesterday, need refund",refund_request,False,Customer explicitly asks for a refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund""
+}",
+M099,"Hi, Where is my certificate? finished all modules asap",certificate_not_received,False,Customer explicitly mentions not receiving the certificate,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly mentions not receiving the certificate""
+}",
+M100,"sir login loop on my phone, please fix asap",login_issue,False,Customer mentions login loop issues on phone,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login loop issues on phone""
+}",
+M101,"Hi, unsubscribe me",stop_messages,False,Customer requested to unsubscribe or stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requested to unsubscribe or stop messages""
+}",
+M102,Pls reply student discount milega? ?,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M103,Urgent!! completed course but certificate nahi aaya pls,certificate_not_received,False,Customer mentions not receiving a certificate after completing a course,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions not receiving a certificate after completing a course""
+}",
+M104,"Hello sir, Test pass kiya, certificate kab milega?",certificate_not_received,False,Customer asks about receiving the certificate after passing the test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about receiving the certificate after passing the test""
+}",
+M105,Bhai remove my number asap,stop_messages,False,Customer requests to remove their number,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove their number""
+}",
+M106,"hi, otp nahi aa raha login ke liye !!",login_issue,False,OTP not received for login attempt,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""OTP not received for login attempt""
+}",
+M107,"Bhai bought by mistake yesterday, need refund pls",refund_request,False,Customer asks for a refund for a mistaken purchase,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks for a refund for a mistaken purchase""
+}",
+M108,pls reply data analytics course itna mehenga kyun hai? !!,price_question,False,Customer asking about the price of a data analytics course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asking about the price of a data analytics course""
+}",
+M109,"Hello sir, my certificate pdf never came after the final test asap",certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M110,Bhai please stop sending messages ?,stop_messages,False,Customer requests to stop receiving messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop receiving messages""
+}",
+M111,certificate download link not working asap,certificate_not_received,False,certificate download link not working,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""certificate download link not working""
+}",
+M112,"Urgent!! bought by mistake yesterday, need refund asap",refund_request,False,Customer explicitly asks for a refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund""
+}",
+M113,Bhai module 3 locked even after payment? !!,course_access,False,Customer mentions module 3 is locked after payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions module 3 is locked after payment""
+}",
+M114,"Please help. I want refund, course not useful thanks",refund_request,False,Customer explicitly asks for a refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund""
+}",
+M115,after certificate will companies call me pls,job_guarantee_question,False,Customer asks about job calls after certificate,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job calls after certificate""
+}",
+M116,"Hi, Please cancel my order and return my money ?",refund_request,False,Customer asks for cancellation and refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks for cancellation and refund""
+}",
+M117,"Hello sir, I paid 249 but it shows payment pending ?",payment_failed,False,Payment explicitly failed and pending,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed and pending""
+}",
+M118,my certificate pdf never came after the final test asap,certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M119,"please help. bought by mistake yesterday, need refund ?",refund_request,False,Customer asks for a refund for a purchased course,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks for a refund for a purchased course""
+}",
+M120,"sir test pass kiya, certificate kab milega? !!",certificate_not_received,False,Customer asks about receiving the certificate after passing the test.,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about receiving the certificate after passing the test.""
+}",
+M121,Please help. Please cancel my order and return my money !!,refund_request,False,Customer explicitly asks for refund and return of money,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for refund and return of money""
+}",
+M122,Please help. completed course but certificate nahi aaya pls,certificate_not_received,False,Customer mentions not receiving certificate after completing course,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions not receiving certificate after completing course""
+}",
+M123,after certificate will companies call me,job_guarantee_question,False,Customer asks about job calls after certificate,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job calls after certificate""
+}",
+M124,Urgent!! price kya hai spoken english ka,price_question,False,Customer asks about the price of a spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of a spoken English course""
+}",
+M125,"hi, completed course but certificate nahi aaya thanks",certificate_not_received,False,Customer completed course but did not receive certificate,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer completed course but did not receive certificate""
+}",
+M126,"Hello sir, Please cancel my order and return my money",refund_request,False,Customer requests cancellation of order and refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests cancellation of order and refund""
+}",
+M127,"bought by mistake yesterday, need refund !!",refund_request,False,Customer explicitly asks for a refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund""
+}",
+M128,sir certificate download link not working,certificate_not_received,False,Customer mentions certificate download link not working,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate download link not working""
+}",
+M129,"Hi, price kya hai spoken english ka ?",price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M130,Pls reply refund process kya hai? 3 din pehle liya tha pls,refund_request,False,Customer asks about the refund process and mentions it was 3 days ago.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the refund process and mentions it was 3 days ago.""
+}",
+M131,Bhai do you give placement guarantee ?,job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M132,Data Analytics course itna mehenga kyun hai?,price_question,False,Customer asking about the price of a Data Analytics course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asking about the price of a Data Analytics course""
+}",
+M133,"Hi, payment failed but money debited from my account ?",payment_failed,False,Payment explicitly failed and money was deducted from the account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed and money was deducted from the account""
+}",
+M134,Urgent!! price kya hai spoken english ka ?,price_question,False,Customer asks about the price of a spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of a spoken English course""
+}",
+M135,"Hi, Data Analytics course itna mehenga kyun hai? ?",price_question,False,Customer asking about the price of a course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asking about the price of a course""
+}",
+M136,Pls reply remove my number ?,stop_messages,False,Customer requests to remove their number,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to remove their number""
+}",
+M137,"Hi, UPI se pay kiya, amount deducted, access nahi mila !!",payment_failed,False,Payment made but access to course is missing,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment made but access to course is missing""
+}",
+M138,Data Analytics course itna mehenga kyun hai? thanks,price_question,False,Customer is asking about the price of a Data Analytics course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer is asking about the price of a Data Analytics course""
+}",
+M139,Data Analytics course itna mehenga kyun hai? thanks,price_question,False,Customer is asking about the price of a Data Analytics course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer is asking about the price of a Data Analytics course""
+}",
+M140,"hello sir, refund process kya hai? 3 din pehle liya tha",refund_request,False,Customer asks about the refund process and mentions it was done 3 days ago.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the refund process and mentions it was done 3 days ago.""
+}",
+M141,"Pls reply forgot password, no reset email ?",login_issue,False,Customer forgot password and unable to reset via email,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer forgot password and unable to reset via email""
+}",
+M142,Urgent!! OTP nahi aa raha login ke liye ?,login_issue,False,Customer mentions OTP not arriving for login,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions OTP not arriving for login""
+}",
+M143,Pls reply price kya hai spoken english ka thanks,price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M144,Pls reply audio missing in lesson 4,course_access,False,Customer reports missing audio in a lesson,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer reports missing audio in a lesson""
+}",
+M145,Pls reply STOP pls,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M146,"Hi, internship dilwaoge kya course ke baad",job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M147,module 3 locked even after payment? asap,course_access,False,Module 3 locked despite successful payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Module 3 locked despite successful payment""
+}",
+M148,Pls reply price kya hai spoken english ka ?,price_question,False,Customer asks about the price of a course in spoken English,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of a course in spoken English""
+}",
+M149,OTP nahi aa raha login ke liye !!,login_issue,False,OTP not received for login attempt,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""OTP not received for login attempt""
+}",
+M150,sir course khul nahi raha app me,course_access,False,Customer mentions course access issue,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions course access issue""
+}",
+M151,mat bhejo message baar baar ?,stop_messages,False,Customer requests to stop messages repeatedly.,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages repeatedly.""
+}",
+M152,paisa kat gaya but course nahi khula thanks,payment_failed,False,Customer mentions payment was made but course access is missing,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions payment was made but course access is missing""
+}",
+M153,Bhai course khul nahi raha app me,course_access,False,Customer mentions course access issue,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions course access issue""
+}",
+M154,"hello sir, price kya hai spoken english ka ?",price_question,False,Customer asks about the price of spoken English course,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about the price of spoken English course""
+}",
+M155,Urgent!! student discount milega? thanks,price_question,False,Customer asks about student discount,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about student discount""
+}",
+M156,"Hi, Where is my certificate? finished all modules asap",certificate_not_received,False,Customer explicitly mentions not receiving the certificate,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly mentions not receiving the certificate""
+}",
+M157,Pls reply payment failed but money debited from my account asap,payment_failed,False,Payment explicitly failed with mention of money being debited from account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed with mention of money being debited from account""
+}",
+M158,pls reply mat bhejo message baar baar ?,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M159,Urgent!! course ke baad job milegi kya? thanks,job_guarantee_question,False,Customer asks about job guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantees after completing a course.""
+}",
+M160,Bhai paisa kat gaya but course nahi khula,payment_failed,False,Customer mentions payment was made but course access is missing,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions payment was made but course access is missing""
+}",
+M161,Urgent!! Please cancel my order and return my money,refund_request,False,Customer requests cancellation and refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests cancellation and refund""
+}",
+M162,"Urgent!! refund chahiye please, galti se buy ho gaya thanks",refund_request,False,Customer requests refund due to purchase error.,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests refund due to purchase error.""
+}",
+M163,sir course ke baad job milegi kya?,job_guarantee_question,False,Customer asks about job guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantees after completing a course.""
+}",
+M164,"Hi, cannot login, says user not found ?",login_issue,False,"Cannot log in, user not found","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Cannot log in, user not found""
+}",
+M165,"Please help. cannot login, says user not found pls",login_issue,False,"Cannot log in, user not found","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Cannot log in, user not found""
+}",
+M166,Please help. payment failed but money debited from my account ?,payment_failed,False,Payment explicitly failed with money deducted from account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed with money deducted from account""
+}",
+M167,"Bhai bought by mistake yesterday, need refund ?",refund_request,False,Customer asks for a refund due to mistaken purchase,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks for a refund due to mistaken purchase""
+}",
+M168,internship dilwaoge kya course ke baad !!,job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M169,Please help. my certificate pdf never came after the final test pls,certificate_not_received,False,Customer mentions certificate not received after final test,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions certificate not received after final test""
+}",
+M170,"I want refund, course not useful ?",refund_request,False,Customer explicitly asks for a refund,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer explicitly asks for a refund""
+}",
+M171,"Please help. forgot password, no reset email ?",login_issue,False,Forgot password issue with no reset email received,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Forgot password issue with no reset email received""
+}",
+M172,Please help. please stop sending messages ?,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M173,"please help. forgot password, no reset email thanks",login_issue,False,Forgot password issue with no reset email received,"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Forgot password issue with no reset email received""
+}",
+M174,"Bhai UPI se pay kiya, amount deducted, access nahi mila thanks",payment_failed,False,"Payment was made via UPI, amount deducted, but access to course is not available","{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment was made via UPI, amount deducted, but access to course is not available""
+}",
+M175,"Pls reply cannot login, says user not found",login_issue,False,Customer mentions login issue with 'user not found',"{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login issue with 'user not found'""
+}",
+M176,"Hello sir, internship dilwaoge kya course ke baad thanks",job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M177,module 3 locked even after payment?,course_access,False,Module 3 locked despite successful payment,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Module 3 locked despite successful payment""
+}",
+M178,mat bhejo message baar baar,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M179,STOP !!,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M180,"Hello sir, STOP thanks",stop_messages,False,Customer requested to STOP messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requested to STOP messages""
+}",
+M181,"Hello sir, mat bhejo message baar baar",stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M182,Bhai do you give placement guarantee,job_guarantee_question,False,"Customer asks about job, internship, or placement guarantees","{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job, internship, or placement guarantees""
+}",
+M183,"hello sir, 100% job guarantee hai na? asap",job_guarantee_question,False,Customer asks about job guarantee,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantee""
+}",
+M184,internship dilwaoge kya course ke baad !!,job_guarantee_question,False,Customer asks about internship guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about internship guarantees after completing a course.""
+}",
+M185,course khul nahi raha app me thanks,course_access,False,Customer mentions course access issue,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions course access issue""
+}",
+M186,"Please help. cannot login, says user not found pls",login_issue,False,"Cannot log in, user not found","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Cannot log in, user not found""
+}",
+M187,"Hello sir, refund chahiye please, galti se buy ho gaya asap",refund_request,False,Customer requests refund due to incorrect purchase,"{
+  ""intent"": ""refund_request"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests refund due to incorrect purchase""
+}",
+M188,Bhai app me login karte hi logout ho jata hai !!,login_issue,False,"Customer mentions login issues, specifically logging out unexpectedly.","{
+  ""intent"": ""login_issue"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions login issues, specifically logging out unexpectedly.""
+}",
+M189,"Hello sir, audio missing in lesson 4 !!",course_access,False,Audio missing in lesson 4,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Audio missing in lesson 4""
+}",
+M190,Please help. where do I find my purchased course pls,course_access,False,Customer is looking for a purchased course,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer is looking for a purchased course""
+}",
+M191,course ke baad job milegi kya? thanks,job_guarantee_question,False,Customer asks about job guarantees after completing a course.,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job guarantees after completing a course.""
+}",
+M192,Bhai course khul nahi raha app me asap,course_access,False,Customer mentions course access issue,"{
+  ""intent"": ""course_access"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer mentions course access issue""
+}",
+M193,mat bhejo message baar baar,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M194,sir STOP asap,stop_messages,False,Customer requests to stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to stop messages""
+}",
+M195,I paid 249 but it shows payment pending,payment_failed,True,Payment explicitly failed and pending,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": true,
+  ""rationale"": ""Payment explicitly failed and pending""
+}",
+M196,"Test pass kiya, certificate kab milega? ?",certificate_not_received,False,Customer asks about receiving the certificate after passing the test.,"{
+  ""intent"": ""certificate_not_received"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about receiving the certificate after passing the test.""
+}",
+M197,Please help. is there any discount code asap,price_question,False,Customer asks about a discount code,"{
+  ""intent"": ""price_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about a discount code""
+}",
+M198,payment failed but money debited from my account,payment_failed,False,Payment explicitly failed and money was deducted from the account,"{
+  ""intent"": ""payment_failed"",
+  ""needs_review"": false,
+  ""rationale"": ""Payment explicitly failed and money was deducted from the account""
+}",
+M199,Bhai unsubscribe me ?,stop_messages,False,Customer requests to unsubscribe or stop messages,"{
+  ""intent"": ""stop_messages"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer requests to unsubscribe or stop messages""
+}",
+M200,"hello sir, after certificate will companies call me ?",job_guarantee_question,False,Customer asks about job calls after certificate,"{
+  ""intent"": ""job_guarantee_question"",
+  ""needs_review"": false,
+  ""rationale"": ""Customer asks about job calls after certificate""
+}",

@@ -1,0 +1,5 @@
+message_id,message,predicted_intent
+M031,sir where do i find my purchased course pls,course_access
+M061,"Hello sir, module 3 locked even after payment? thanks",course_access
+M080,"Please help. UPI se pay kiya, amount deducted, access nahi mila asap",payment_failed
+M114,"Please help. I want refund, course not useful thanks",refund_request

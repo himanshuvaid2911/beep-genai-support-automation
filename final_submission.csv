@@ -1,0 +1,11 @@
+message_id,intent,draft_reply
+M084,certificate_not_received,Sorry for the inconvenience. Please share your registered email ID and a screenshot of the certificate download issue so our support team can check it.
+M042,course_access,Sorry for the inconvenience. Please share the course name and a screenshot of the video loading issue so we can help you.
+M168,job_guarantee_question,"Bhai, hum job ya internship guarantee nahi karte. Course mein aapko practical skills, learning practice aur certificate milta hai, jo aapki career preparation mein help kar sakte hain."
+M014,login_issue,OTP nahi aa raha hai toh please apna registered mobile number share karein. Hum login issue check karne mein help karenge.
+M017,payment_failed,"Sorry for the inconvenience. If your payment failed but money was deducted, the amount is automatically reversed within 5–7 working days. Please share your UPI transaction ID for verification."
+M135,price_question,"Our regular courses cost Rs 249 each, while Data Analytics Pro costs Rs 1,499. There are currently no discount codes or EMI options. Please confirm which course you're referring to."
+M060,refund_request,A full refund is available within 7 days of purchase if less than 30% of the course has been watched. Please confirm your purchase date and course completion percentage so we can check your eligibility.
+M110,stop_messages,You have been unsubscribed and will no longer receive our messages.
+M010,payment_failed,"Sir, please share your UPI transaction ID so we can verify the payment status and help restore your course access. We don't want to assume the payment failed before checking it."
+M097,refund_request,"Since you purchased yesterday, you may be eligible for a full refund if less than 30% of the course has been watched. Please confirm how much of the course you've completed."

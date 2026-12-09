@@ -1,0 +1,6 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+classified_messages_checkpoint_30.csv
